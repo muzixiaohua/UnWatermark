@@ -1,0 +1,36 @@
+{
+  "name": "UnWatermark",
+  "version": "1.0.0",
+  "description": "Open-source video watermark removal tool with tkinter GUI",
+  "author": "杭州极序信息技术工作室",
+  "license": "MIT",
+  "type": "tool",
+  "entry": "unwatermark.py",
+  "python": ">=3.8",
+  "dependencies": [
+    "Pillow>=10.0",
+    "requests>=2.28",
+    "tkinterdnd2>=0.3"
+  ],
+  "skills": [
+    "SKILL.md"
+  ],
+  "hermes_agent": {
+    "install": [
+      "pip install -r requirements.txt",
+      "hermes skill install ."
+    ],
+    "trigger_keywords": [
+      "remove watermark",
+      "unwatermark",
+      "视频水印清除"
+    ]
+  },
+  "tags": [
+    "video",
+    "watermark",
+    "ffmpeg",
+    "tkinter",
+    "hermes"
+  ]
+}
